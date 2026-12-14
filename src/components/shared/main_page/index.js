@@ -1,0 +1,6 @@
+export * from "./Navbar"
+export * from "./Hero"
+export * from "./SectionHeading"
+export * from "./Hero"
+export * from "./HowItWorks"
+export * from "./WordOfTheDay"
